@@ -1,0 +1,20 @@
+{{define "content"}}
+<h2>Редактировать трату</h2>
+
+<form method="POST" action="/expenses/{{.Expense.ID}}/edit">
+    <label>Сумма:
+        <input type="number" name="amount" step="0.01" min="0.01" value="{{printf "%.2f" .Expense.Amount}}" required>
+    </label>
+
+    <label>Описание:
+        <input type="text" name="description" value="{{.Expense.Description}}" required>
+    </label>
+
+    <label>Дата:
+        <input type="date" name="date" value="{{.Expense.Date}}" required>
+    </label>
+
+    <button type="submit">Сохранить</button>
+    <a href="/expenses">Отмена</a>
+</form>
+{{end}}
