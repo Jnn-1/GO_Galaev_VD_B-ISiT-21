@@ -1,0 +1,90 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header {
+    border-bottom: 2px solid #333;
+    margin-bottom: 20px;
+}
+
+nav a {
+    margin-right: 15px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td {
+    border: 1px solid #999;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background: #eee;
+}
+
+form label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+input {
+    display: block;
+    padding: 6px;
+    margin-top: 4px;
+}
+
+footer {
+    margin-top: 30px;
+    color: #777;
+    font-size: 14px;
+}
+
+td.actions form {
+    display: inline;
+    margin-left: 10px;
+}
+
+button.link-danger {
+    background: none;
+    border: none;
+    padding: 0;
+    color: #c00;
+    text-decoration: underline;
+    cursor: pointer;
+    font: inherit;
+}
+
+select {
+    display: block;
+    padding: 6px;
+    margin-top: 4px;
+}
+
+form.filter {
+    margin-bottom: 20px;
+}
+
+form.filter label {
+    display: inline-block;
+    margin-right: 15px;
+}
+
+form.logout {
+    display: inline;
+}
+
+.error {
+    color: #c00;
+}
+
+.chart-box {
+    max-width: 500px;
+    margin-bottom: 30px;
+}
