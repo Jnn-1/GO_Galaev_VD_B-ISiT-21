@@ -1,0 +1,173 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+    color: #222;
+    background: #f5f6f8;
+}
+
+header {
+    border-bottom: 2px solid #2c5aa0;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+}
+
+header h1 {
+    margin: 0 0 10px 0;
+    font-size: 24px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 16px;
+}
+
+a {
+    color: #2c5aa0;
+}
+
+main {
+    background: #fff;
+    padding: 20px;
+    border-radius: 6px;
+}
+
+h2 {
+    margin-top: 0;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background: #eef1f6;
+}
+
+form label {
+    display: block;
+    margin-bottom: 12px;
+}
+
+input, select {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    padding: 8px;
+    margin-top: 4px;
+    font-size: 16px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+}
+
+button {
+    padding: 8px 16px;
+    font-size: 16px;
+    background: #2c5aa0;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1f4278;
+}
+
+button.link-danger {
+    background: none;
+    padding: 0;
+    color: #c00;
+    text-decoration: underline;
+    font: inherit;
+}
+
+td.actions form {
+    display: inline;
+    margin-left: 10px;
+}
+
+form.filter {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+form.filter label {
+    margin-bottom: 0;
+}
+
+form.filter input, form.filter select {
+    width: auto;
+}
+
+form.logout {
+    display: inline;
+}
+
+.links a {
+    margin-right: 16px;
+}
+
+.error {
+    color: #c00;
+}
+
+.chart-box {
+    max-width: 500px;
+    margin-bottom: 30px;
+}
+
+footer {
+    margin-top: 30px;
+    color: #777;
+    font-size: 14px;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    main {
+        padding: 12px;
+    }
+
+    header h1 {
+        font-size: 20px;
+    }
+
+    input, select {
+        max-width: 100%;
+    }
+
+    form.filter {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    form.filter input, form.filter select {
+        width: 100%;
+    }
+}

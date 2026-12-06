@@ -1,0 +1,21 @@
+{{define "content"}}
+<h2>Вход</h2>
+
+{{if .Error}}
+<p class="error">{{.Error}}</p>
+{{end}}
+
+<form method="POST" action="/login">
+    <label>Email:
+        <input type="email" name="email" value="{{.Email}}" required>
+    </label>
+
+    <label>Пароль:
+        <input type="password" name="password" required>
+    </label>
+
+    <button type="submit">Войти</button>
+</form>
+
+<p>Нет аккаунта? <a href="/register">Зарегистрироваться</a></p>
+{{end}}
